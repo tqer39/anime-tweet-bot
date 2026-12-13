@@ -1,3 +1,4 @@
 # anime-tweet-bot
 
-A bot for tweeting about anime.
+アニメに関するツイートを生成・投稿する Bot として使用していました。
+現在は利用を終了しており、投稿用ワークフローと生成・投稿スクリプトは削除しています。
